@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Databricks execution state
+*checkpoint*
+_checkpoints/
+*.log
+
+# Local data files
+data/
+*.csv
+*.parquet
+
+# Secrets and credentials
+.env
+*.pem
+*.key
